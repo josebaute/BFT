@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>IA Lab | BFTech</title>
+  <meta name="description"
+    content="IA Lab, la nueva herramienta de BFTech, estará disponible próximamente. Déjanos tus datos y te avisaremos." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="/assets/img/logoBFT-favicon.png" sizes="48x48" />
+  <link rel="apple-touch-icon" href="/assets/img/logoBFT-favicon.png" sizes="180x180" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles/styles.css" />
+  <script src="/scripts/cookies.js"></script>
+  <script src="/scripts/contact_form.js"></script>
+</head>
+
+<body>
+  <header class="ialab-header">
+    <div class="logo">
+      <a href="https://bftech.es/" aria-label="Volver a BFTech">
+        <img src="/assets/img/logoBFT.svg" alt="BFTech" />
+      </a>
+    </div>
+    <a class="ialab-back-link" href="https://bftech.es/">Volver a BFTech</a>
+  </header>
+
+  <main class="ialab-page">
+    <section class="ialab-hero" aria-labelledby="ialab-title">
+      <p class="ialab-eyebrow">Una nueva herramienta de BFTech</p>
+      <h1 id="ialab-title">Estamos terminando IA Lab</h1>
+      <p>Muy pronto podrás descubrir nuestra nueva herramienta de inteligencia artificial.</p>
+      <p>Déjanos tus datos y te avisaremos en cuanto esté lista.</p>
+    </section>
+
+    <section class="ialab-signup" aria-labelledby="ialab-signup-title">
+      <h2 id="ialab-signup-title">¿Te interesa IA Lab?</h2>
+      <form id="contact-form" class="ialab-form" action="https://formspree.io/f/meeljyjj" method="POST">
+        <input type="hidden" name="_subject" value="Nuevo contacto interesado en IA Lab" />
+        <div class="input-group">
+          <label for="ialab-name">Nombre
+            <input id="ialab-name" name="name" type="text" autocomplete="name" required class="form-input" />
+          </label>
+          <label for="ialab-email">Correo electrónico
+            <input id="ialab-email" name="email" type="email" autocomplete="email" required class="form-input" />
+          </label>
+          <label for="ialab-phone">Teléfono (opcional)
+            <input id="ialab-phone" name="phone" type="tel" autocomplete="tel" class="form-input" />
+          </label>
+          <label class="ialab-consent">
+            <input name="privacy_consent" type="checkbox" value="accepted" required />
+            <span>He leído y acepto la <a href="https://bftech.es/politica-privacidad.html" target="_blank"
+                rel="noopener">Política de Privacidad</a>.</span>
+          </label>
+        </div>
+
+        <button type="submit" id="submit-btn">
+          <span id="submit-text">Avísame cuando esté lista</span>
+        </button>
+        <div id="success-message" class="hidden" role="status" aria-live="polite">
+          ¡Gracias! Te avisaremos cuando IA Lab esté disponible.
+        </div>
+      </form>
+      <p>Usaremos tus datos únicamente para informarte sobre la disponibilidad de IA Lab.</p>
+    </section>
+  </main>
+
+  <footer class="ialab-footer">
+    <a href="https://bftech.es/aviso-legal.html">Aviso Legal</a>
+    ·
+    <a href="https://bftech.es/politica-privacidad.html">Política de Privacidad</a>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner">
+    <div class="cookie-content">
+      <div class="cookie-text">
+        <p><strong>Usamos cookies</strong> para mejorar tu experiencia y analizar el tráfico. Al continuar
+          navegando aceptas nuestra <a href="https://bftech.es/politica-privacidad.html" target="_blank"
+            rel="noopener">Política de Privacidad</a>.</p>
+      </div>
+      <div class="cookie-buttons">
+        <button id="cookie-reject" class="cookie-btn cookie-reject">Rechazar</button>
+        <button id="cookie-accept" class="cookie-btn cookie-accept">Aceptar</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

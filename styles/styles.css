@@ -3799,6 +3799,165 @@ dialog.subscription-dialog::backdrop {
   color: #ffd642;
 }
 
+.ialab-header {
+  position: absolute;
+  padding: 0 8%;
+}
+
+.ialab-header .logo img {
+  width: 110px;
+}
+
+.ialab-back-link {
+  color: #ffd642;
+  font-family: "GothamMedium", sans-serif;
+  text-decoration: none;
+}
+
+.ialab-back-link:hover,
+.ialab-back-link:focus-visible {
+  color: white;
+}
+
+.ialab-page {
+  min-height: 100vh;
+  padding: 150px 24px 80px;
+}
+
+.ialab-hero,
+.ialab-signup {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ialab-eyebrow {
+  margin-bottom: 20px;
+  color: #ffd642;
+  font-family: "GothamMedium", sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ialab-hero h1 {
+  margin-bottom: 24px;
+  font-family: "GothamBold", sans-serif;
+  font-size: clamp(2.4rem, 7vw, 4.5rem);
+  line-height: 1.1;
+}
+
+.ialab-hero p:not(.ialab-eyebrow) {
+  max-width: 620px;
+  margin: 0 auto 16px;
+  color: #dcdcdc;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.ialab-signup {
+  margin-top: 56px;
+  padding: 36px;
+  border: 1px solid rgba(255, 214, 66, 0.35);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.035);
+  text-align: left;
+}
+
+.ialab-signup h2 {
+  margin-bottom: 12px;
+  color: #ffd642;
+  font-family: "GothamBold", sans-serif;
+  font-size: clamp(1.35rem, 4vw, 1.8rem);
+  text-align: center;
+}
+
+.ialab-signup > p {
+  margin-top: 18px;
+  color: #aaa;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.ialab-form {
+  margin-top: 28px !important;
+}
+
+.ialab-form .input-group {
+  display: flex;
+}
+
+.ialab-form .input-group label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #eee;
+  font-size: 0.95rem;
+}
+
+.ialab-form .form-input {
+  margin: 0;
+}
+
+.ialab-form .ialab-consent {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 4px;
+  color: #bbb;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.ialab-consent input {
+  flex: 0 0 auto;
+  margin-top: 4px;
+  accent-color: #ffd642;
+}
+
+.ialab-consent a {
+  color: #ffd642;
+}
+
+.ialab-form #submit-btn:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.ialab-form #success-message {
+  margin-top: 0;
+}
+
+.ialab-footer {
+  padding: 24px;
+  color: #aaa;
+  text-align: center;
+}
+
+.ialab-footer a {
+  color: #ffd642;
+}
+
+@media screen and (max-width: 600px) {
+  .ialab-header {
+    padding: 0 6%;
+  }
+
+  .ialab-header .logo img {
+    width: 90px;
+  }
+
+  .ialab-page {
+    padding: 125px 18px 56px;
+  }
+
+  .ialab-signup {
+    margin-top: 36px;
+    padding: 24px 18px;
+  }
+}
+
 @media screen and (max-width: 1100px) {
   .subscription-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
