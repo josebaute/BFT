@@ -3799,6 +3799,192 @@ dialog.subscription-dialog::backdrop {
   color: #ffd642;
 }
 
+.team-tech-section {
+  padding: 88px 6%;
+}
+
+.team-tech-container {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+}
+
+.team-tech-header {
+  max-width: 800px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.team-tech-eyebrow {
+  margin-bottom: 12px;
+  color: #ffd642;
+  font-family: "GothamBold", sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.team-tech-header h2 {
+  margin-bottom: 30px;
+  color: #ffd642;
+  font-family: "GothamBold", sans-serif;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  line-height: 1.25;
+}
+
+.team-tech-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.team-tech-highlights li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  background: rgba(23, 23, 23, 0.72);
+  backdrop-filter: blur(8px);
+}
+
+.team-tech-highlight-index {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border: 1px solid rgba(255, 214, 66, 0.45);
+  border-radius: 50%;
+  color: #ffd642;
+  font-family: "GothamBold", sans-serif;
+  font-size: 0.75rem;
+}
+
+.team-tech-highlights h3 {
+  color: #fff;
+  font-family: "GothamBold", sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.team-tech-highlights p {
+  margin-top: 5px;
+  color: #bdbdbd;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.team-tech-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 900px);
+  justify-content: center;
+}
+
+.team-tech-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid rgba(255, 214, 66, 0.4);
+  border-radius: 12px;
+  background:
+    linear-gradient(145deg, rgba(255, 214, 66, 0.07), rgb(23, 23, 23) 58%);
+}
+
+.team-tech-badge {
+  align-self: flex-start;
+  margin-bottom: 16px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #ffd642;
+  color: #111;
+  font-family: "GothamBold", sans-serif;
+  font-size: 0.75rem;
+}
+
+.team-tech-card h3 {
+  color: #ffd642;
+  font-family: "GothamBold", sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.team-tech-description {
+  max-width: 760px;
+  margin-top: 14px;
+  color: #bbb;
+  line-height: 1.65;
+}
+
+.team-tech-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 28px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team-tech-benefits li {
+  position: relative;
+  padding-left: 22px;
+  color: #e0e0e0;
+  line-height: 1.5;
+}
+
+.team-tech-benefits li::before {
+  position: absolute;
+  left: 0;
+  color: #ffd642;
+  content: "✓";
+}
+
+.team-tech-cta {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px 32px;
+  margin-top: 40px;
+  padding: 28px 32px;
+  border: 1px solid rgba(255, 214, 66, 0.38);
+  border-radius: 12px;
+  background: linear-gradient(100deg, rgba(255, 214, 66, 0.12), rgba(23, 23, 23, 0.85));
+}
+
+.team-tech-cta h2 {
+  color: #ffd642;
+  font-family: "GothamBold", sans-serif;
+  font-size: clamp(1.25rem, 2.4vw, 1.8rem);
+}
+
+.team-tech-cta p {
+  color: #d0d0d0;
+  line-height: 1.6;
+}
+
+.team-tech-cta a {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  padding: 13px 22px;
+  border: 1px solid #ffd642;
+  border-radius: 6px;
+  background: #ffd642;
+  color: #111;
+  font-family: "GothamBold", sans-serif;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.team-tech-cta a:hover,
+.team-tech-cta a:focus-visible {
+  background: transparent;
+  color: #ffd642;
+}
+
 .ialab-header {
   position: absolute;
   padding: 0 8%;
@@ -3967,6 +4153,40 @@ dialog.subscription-dialog::backdrop {
 }
 
 @media screen and (max-width: 600px) {
+  .team-tech-section {
+    padding: 64px 6%;
+  }
+
+  .team-tech-header {
+    margin-bottom: 32px;
+  }
+
+  .team-tech-header h2 {
+    margin-bottom: 24px;
+  }
+
+  .team-tech-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .team-tech-card {
+    padding: 26px 22px;
+  }
+
+  .team-tech-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .team-tech-cta {
+    grid-template-columns: 1fr;
+    padding: 26px 20px;
+  }
+
+  .team-tech-cta a {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
   .subscription-section {
     padding: 64px 6%;
   }
